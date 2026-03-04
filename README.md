@@ -1,16 +1,45 @@
-# React + Vite
+Interactive Rating Component ⭐️
+Đây là giải pháp cho thử thách Interactive rating component trên Frontend Mentor. Dự án giúp người dùng thực hiện đánh giá mức độ hài lòng và nhận phản hồi tức thì.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Tính năng
+Chọn mức độ đánh giá: Người dùng có thể chọn từ 1 đến 5.
 
-Currently, two official plugins are available:
+Trạng thái tương tác: Hiệu ứng Hover và Active (màu cam) cho các nút số.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Chuyển đổi màn hình: Logic chuyển từ thẻ Rating sang thẻ Thank You mà không cần load lại trang.
 
-## React Compiler
+Responsive Design: Hiển thị hoàn hảo trên cả thiết bị di động và máy tính để bàn.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Công nghệ sử dụng
+React.js - Thư viện JavaScript để xây dựng giao diện.
 
-## Expanding the ESLint configuration
+Tailwind CSS - Framework CSS để thiết kế nhanh và hiện đại.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Vite - Công cụ build hỗ trợ môi trường phát triển nhanh.
+
+Google Fonts - Sử dụng font 'Overpass' theo yêu cầu thiết kế.
+
+💡 Bài học kinh nghiệm
+Qua dự án này, mình đã củng cố được các kiến thức về:
+
+Quản lý trạng thái bằng useState.
+
+Truyền dữ liệu giữa các Component thông qua Props.
+
+Render giao diện có điều kiện (Conditional Rendering).
+
+Xử lý logic kiểm tra (Validation) trước khi Submit.
+📦 Cài đặt dự án
+Nếu bạn muốn chạy thử dự án này dưới máy cục bộ:
+
+Clone dự án:
+Bash
+git clone https://github.com/qvu04/InteractiveRating.git
+
+Cài đặt thư viện:
+Bash
+npm install
+Chạy dự án:
+
+Bash
+npm run dev
